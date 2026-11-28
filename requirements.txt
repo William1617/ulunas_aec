@@ -1,0 +1,7 @@
+# Inference (infer_onnx.py) needs only numpy + soundfile + onnxruntime;
+# export (export_deploy.py) additionally needs torch and onnx.
+numpy
+soundfile
+onnxruntime
+onnx
+torch>=2.0
